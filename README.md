@@ -1,16 +1,19 @@
-## Hi there 👋
+# Tasty Care Server
 
-<!--
-**tastycare-server/tastycare-server** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Servidor proxy para conectar la app con Claude API sin problemas de CORS.
 
-Here are some ideas to get you started:
+## Deploy en Render.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+1. Sube esta carpeta a GitHub (repositorio nuevo)
+2. Ve a render.com → New → Web Service
+3. Conecta tu repositorio de GitHub
+4. Configuración:
+   - Name: tastycare-server
+   - Runtime: Node
+   - Build Command: npm install
+   - Start Command: npm start
+5. Plan: Free
+6. Deploy
+
+Una vez desplegado, copia la URL (ej: https://tastycare-server.onrender.com)
+y pégala en la app de Netlify en Config → URL del servidor.
